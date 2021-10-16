@@ -1,1 +1,4 @@
-Welcome to the SWE-573 wiki!
+1. Research
+   1. Resources
+   1. Git
+1. Project
