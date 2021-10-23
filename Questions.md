@@ -8,7 +8,7 @@
 
 - **Who are the stakeholders in this project?**
 
-- **On what platforms will this application be available?
+- **On what platforms will this application be available?**
 
  
 - **What kind of services can users / members offer?**
