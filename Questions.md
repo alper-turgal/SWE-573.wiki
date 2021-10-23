@@ -8,6 +8,8 @@
 
 - **Who are the stakeholders in this project?**
 
+- **On what platforms will this application be available?
+
  
 - **What kind of services can users / members offer?**
 
@@ -82,7 +84,10 @@
 
   After the mutual agreement on the contents, medium, location, and time of the service this information will be visible to and approved by the two parties. These items can be changed after the approval step by mutual consent. After the service is completed, a form will be available and will be filled by the service provider then to be approved by the recipient. After the approval, the credits will be transferred to the service provider.
 
-- **What will happen in case of misconduct, abuse ,or disagreement?**
+- **What will happen in case of misconduct, abuse, or disagreement?**
+
+  There will be a complain button to pass the issue to people who will make an investigation and will give a final decision.
+
 
 
 
