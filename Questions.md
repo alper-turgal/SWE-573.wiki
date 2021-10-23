@@ -9,8 +9,9 @@
 - **Who are the stakeholders in this project?**
 
 - **On what platforms will this application be available?**
+  Web and mobile.
+- **How many people are expected to use this application?**
 
- 
 - **What kind of services can users / members offer?**
 
   online and physical services
@@ -88,7 +89,7 @@
 
   There will be a complain button to pass the issue to people who will make an investigation and will give a final decision.
 
-
+- **What will be the sections in the app that users can navigate?**
 
 
 
