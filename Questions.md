@@ -1,10 +1,14 @@
 ##Questions
 - **Could please describe the purpose of this application?**
 
-    This is an app that brings together the people who are willing to help each other. Using this app they will be able to exchange services. They van also help each other forming a community.
+    This is an app that brings together the people who are willing to help each other. Using this app they will be able to exchange services. They can also help each other by forming a community.
 - **What type of communities can people form?**
 
-  Neighbours, employers of the same company, students, teachers, collagues, social groups can form a community.
+  Neighbors, employers of the same company, students, teachers, colleagues, social groups can form a community.
+
+- **Who are the stakeholders in this project?**
+
+ 
 - **What kind of services can users / members offer?**
 
   online and physical services
@@ -20,10 +24,13 @@
 
   Time created from any type of work will have equal value. Each member shall have a record of the time earned for their services. 
 
-  When they spend an hour on an activity that helps others, they receive one time credit. When they need help from others, they can use the time credits that they have accumulated.
+  When they spend an hour on an activity that helps others, they receive one-time credit. When they need help from others, they can use the time credits that they have accumulated.
 - **How will people pay when they receive services?**
 
-  When one member provides a service to another member, they use the platform to record that exchange. Time credits in the service recipient’s account then transfer to the service provider’s account.
+  When one member provides a service to another member, they use the platform to record that exchange. Time credits in the service recipient’s account are then transferred to the service provider’s account.
+- **How a newcomer can start to benefit from services?**
+
+  Every newcomer will be credited with two hours in the beginning.
 - **Is it possible to buy or sell time credits with real money?**
 
   No.
@@ -50,20 +57,32 @@
 
 - **Is there any geographical constraint ?**
 
-  For online sevices, no. For physical services people will mention the location where they can render their services.
+  For online services, no. For physical services, people will mention the location where they can render their services.
 - **How will people be aware of the available services ?**
 
-  There will be a search function in the app for sevices and also a list of services available on a location and time basis.
+  There will be a search function in the app for services and also a list of services available on a location and time basis.
 - **How can people demand services?**
   
   In the list of available services they can see the profile of the person offering the service, and they will be able to send a message to that person to decide on the details.
-- **What type of information will be visible in the profile?**
+- **What type of information will be visible to others in the profile of the member?**
     - user name
     - current services offered
     - skills (optional)
     - total hours devoted for each type of service 
-    - average rating for each type of service and average rating for total amount of services 
-    - comments on previous services provided
+    - average rating received for each type of service and the average rating for the total amount of services 
+    - comments received on the previous services provided
+- **What will be the contents of the "my profile" section?**
+    - account information
+    - credits accumulated
+    - history of the services received and provided with an hour information
+    - ratings and comments received
+    - average rating for each type of service and the average rating for the total amount of different services 
+    - comments received on the previous services provided
+- **How will the process of providing and receiving a service will be logged and tracked?**
+
+  After the mutual agreement on the contents, medium, location, and time of the service this information will be visible to and approved by the two parties. These items can be changed after the approval step by mutual consent. After the service is completed, a form will be available and will be filled by the service provider then to be approved by the recipient. After the approval, the credits will be transferred to the service provider.
+
+- **What will happen in case of misconduct, abuse ,or disagreement?**
 
 
 
